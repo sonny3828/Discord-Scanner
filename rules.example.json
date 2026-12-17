@@ -1,0 +1,104 @@
+{
+  "rules": [
+    {
+      "name": "Drops Twitch",
+      "enabled": true,
+      "channel_ids": [
+        123456789012345678,
+        234567890123456789
+      ],
+      "allowed_author_ids": [],
+      "ignored_author_ids": [],
+      "scan_bots": true,
+      "ignore_self": true,
+      "any_keywords": [
+        "drop actif",
+        "twitch drops"
+      ],
+      "all_keywords": [],
+      "keyword_groups": [
+        ["twitch", "drop"],
+        ["giveaway", "live"]
+      ],
+      "regex": [
+        "https?://(?:www\\.)?twitch\\.tv/drops"
+      ],
+      "exclude_keywords": [
+        "termine",
+        "expire",
+        "fini"
+      ],
+      "whole_words": false,
+      "ntfy_priority": 5,
+      "ntfy_tags": [
+        "rotating_light",
+        "video_game"
+      ],
+      "ntfy_topic": null,
+      "discord_webhook_url": null,
+      "ping_role_or_user": "<@123456789012345678>"
+    },
+    {
+      "name": "Restock GPU / Bons Plans",
+      "enabled": true,
+      "channel_ids": [
+        "345678901234567890"
+      ],
+      "allowed_author_ids": [
+        987654321098765432
+      ],
+      "ignored_author_ids": [],
+      "scan_bots": true,
+      "ignore_self": true,
+      "any_keywords": [
+        "rtx 5080",
+        "rtx 5090"
+      ],
+      "all_keywords": [
+        "stock"
+      ],
+      "keyword_groups": [],
+      "regex": [
+        "\\b\\d{3,4}\\s*(?:eur|€)\\b"
+      ],
+      "exclude_keywords": [
+        "rupture",
+        "out of stock",
+        "occasion"
+      ],
+      "whole_words": true,
+      "ntfy_priority": 5,
+      "ntfy_tags": [
+        "zap",
+        "moneybag"
+      ],
+      "ntfy_topic": null,
+      "discord_webhook_url": null,
+      "ping_role_or_user": null
+    },
+    {
+      "name": "Annonces Forum (Exemple désactivé)",
+      "enabled": false,
+      "channel_ids": [
+        456789012345678901
+      ],
+      "scan_bots": true,
+      "ignore_self": true,
+      "any_keywords": [
+        "edition limitee",
+        "code promo"
+      ],
+      "exclude_keywords": [
+        "test"
+      ],
+      "whole_words": false,
+      "ntfy_priority": 4,
+      "ntfy_tags": [
+        "loudspeaker"
+      ],
+      "ntfy_topic": "topic-secondaire-optionnel",
+      "discord_webhook_url": "https://discord.com/api/webhooks/000000000000000000/REMPLACER_PAR_VOTRE_TOKEN",
+      "ping_role_or_user": "<@&999999999999999999>"
+    }
+  ]
+}
